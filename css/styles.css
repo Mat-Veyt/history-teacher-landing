@@ -1354,7 +1354,7 @@ body.menu-open .mobile-menu__backdrop { opacity: 1; }
   color: var(--navy);
 }
 .about__stats strong small { font-size: 16px; color: var(--muted); letter-spacing: 0; }
-.about__stats span { display: block; margin-top: 8px; font-size: 9.5px; line-height: 1.45; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+.about__stats > div > span { display: block; margin-top: 8px; font-size: 9.5px; line-height: 1.45; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
 .about__bio { margin-top: 24px; font-size: 15px; line-height: 1.75; color: var(--muted); }
 
 .credentials { margin-top: 24px; border-top: 1px solid var(--line); }
@@ -2063,7 +2063,7 @@ body.menu-open .mobile-menu__backdrop { opacity: 1; }
 
   .about__stats { gap: 10px; }
   .about__stats strong { font-size: 25px; }
-  .about__stats span { font-size: 8px; }
+  .about__stats > div > span { font-size: 8px; }
   .photo-frame { padding: 9px; }
   .photo-caption { padding-left: 2px; }
 
