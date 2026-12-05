@@ -1,0 +1,36 @@
+# Исходники и архивы — не публикуются
+*.zip
+*.rar
+*.7z
+*.psd
+*.ai
+*.fig
+*.sketch
+
+# Исходники фото преподавателя (сайт их не использует)
+coach.png
+HistiryCoach.jpg
+
+# Брифы, референсы, рабочие выгрузки
+*.docx
+*.pdf
+Ref_*
+reference/
+_source/
+source/
+
+# Зависимости и секреты
+node_modules/
+.env
+.env.*
+*.log
+
+# Конфиг съёмки скриншотов для README
+.capture.json
+
+# Мусор ОС и редактора
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
